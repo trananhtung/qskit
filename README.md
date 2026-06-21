@@ -3,10 +3,10 @@
 > Tiny, type-safe **query string** parse & stringify — multiple array formats (bracket / index / comma / repeat) and number/boolean coercion. **Zero dependencies**.
 
 [![CI](https://github.com/trananhtung/qskit/actions/workflows/ci.yml/badge.svg)](https://github.com/trananhtung/qskit/actions/workflows/ci.yml)
-[![npm version](https://img.shields.io/npm/v/qskit.svg)](https://www.npmjs.com/package/qskit)
-[![bundle size](https://img.shields.io/bundlephobia/minzip/qskit)](https://bundlephobia.com/package/qskit)
-[![types](https://img.shields.io/npm/types/qskit.svg)](https://www.npmjs.com/package/qskit)
-[![license](https://img.shields.io/npm/l/qskit.svg)](./LICENSE)
+[![npm version](https://img.shields.io/npm/v/@billdaddy/qskit.svg)](https://www.npmjs.com/package/@billdaddy/qskit)
+[![bundle size](https://img.shields.io/bundlephobia/minzip/@billdaddy/qskit)](https://bundlephobia.com/package/@billdaddy/qskit)
+[![types](https://img.shields.io/npm/types/@billdaddy/qskit.svg)](https://www.npmjs.com/package/@billdaddy/qskit)
+[![license](https://img.shields.io/npm/l/@billdaddy/qskit.svg)](./LICENSE)
 
 `URLSearchParams` is fine until you need arrays as `tags[]=a&tags[]=b`, numbers
 that come back as numbers, or stable sorted output. `qskit` gives you `parse` and
@@ -14,7 +14,7 @@ that come back as numbers, or stable sorted output. `qskit` gives you `parse` an
 coercion — symmetric, predictable, and **zero-dependency**.
 
 ```ts
-import { parse, stringify } from "qskit";
+import { parse, stringify } from "@billdaddy/qskit";
 
 parse("a=1&a=2&page=3");          // { a: ["1", "2"], page: "3" }
 stringify({ tags: ["x", "y"] });  // "tags=x&tags=y"
@@ -36,14 +36,14 @@ stringify({ tags: ["x", "y"] });  // "tags=x&tags=y"
 ## Install
 
 ```bash
-npm install qskit
-# or: pnpm add qskit  /  yarn add qskit  /  bun add qskit
+npm install @billdaddy/qskit
+# or: pnpm add @billdaddy/qskit  /  yarn add @billdaddy/qskit  /  bun add @billdaddy/qskit
 ```
 
 ## `parse(input, options?)`
 
 ```ts
-import { parse } from "qskit";
+import { parse } from "@billdaddy/qskit";
 
 parse("?a=1&b=2");                 // { a: "1", b: "2" } (leading ?/# ignored)
 parse("a=1&a=2");                  // { a: ["1", "2"] }
@@ -68,7 +68,7 @@ interface ParseOptions {
 ## `stringify(object, options?)`
 
 ```ts
-import { stringify } from "qskit";
+import { stringify } from "@billdaddy/qskit";
 
 stringify({ a: 1, b: "x", c: true });              // "a=1&b=x&c=true"
 stringify({ ids: [1, 2] });                        // "ids=1&ids=2"

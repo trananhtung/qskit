@@ -1,5 +1,5 @@
 {
-  "name": "qskit",
+  "name": "@billdaddy/qskit",
   "version": "0.1.0",
   "description": "Tiny, type-safe query string parse and stringify — array formats (bracket/index/comma/repeat) and number/boolean coercion. Zero dependencies.",
   "keywords": [
